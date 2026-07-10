@@ -1,6 +1,6 @@
-# Smiling Coast FC Academy (CS001) — Style Guide
+# Smiling Coast FC Academy (CS001): Style Guide
 
-Design system: **"Editorial Academy — chalk & ink."** Neutral, magazine-like,
+Design system: **"Editorial Academy: chalk & ink."** Neutral, magazine-like,
 photography-led. Colour is used sparingly; type and whitespace do the work.
 
 ## Layout
@@ -12,7 +12,7 @@ photography-led. Colour is used sparingly; type and whitespace do the work.
 
 ## Colours
 
-Colour stays under ~10% of the surface — the photography carries the vibrancy.
+Colour stays under ~10% of the surface. The photography carries the vibrancy.
 
 ### Neutrals (dominant)
 
@@ -23,15 +23,15 @@ Colour stays under ~10% of the surface — the photography carries the vibrancy.
 
 ### Accents (sparing)
 
-- **Pitch Green**: `#0E5C33` — solid CTA, links, value marks
-- **Gold**: `#B58A2C` — section index numerals, small marks, active-nav underline
+- **Pitch Green**: `#0E5C33`: solid CTA, links, value marks
+- **Gold**: `#B58A2C`: section index numerals, small marks, active-nav underline
 
 ## Typography
 
 Distinctive, self-hosted (no CDN). Display serif + grotesque body.
 
-- **Display**: `Fraunces` (serif) — headlines, editorial numerals, figures
-- **Body / labels**: `Archivo` (grotesque) — paragraphs, uppercase kickers, buttons
+- **Display**: `Fraunces` (serif): headlines, editorial numerals, figures
+- **Body / labels**: `Archivo` (grotesque): paragraphs, uppercase kickers, buttons
 - Body: 17px (`1.0625rem`), line-height 1.6
 - Headline scale (fluid): hero `clamp(2.2rem, 5.2vw, 4.2rem)`, section title `clamp(1.5rem, 2.9vw, 2.35rem)`
 - Eyebrows/kickers: Archivo 600, uppercase, `letter-spacing: 0.22em`

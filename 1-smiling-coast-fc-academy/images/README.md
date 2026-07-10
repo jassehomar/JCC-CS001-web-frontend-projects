@@ -6,7 +6,7 @@ of Gambian and West-African football, downloaded locally from
 inline `<svg>` in the HTML/CSS (self-contained, no CDN) and are **not** files in
 this folder.
 
-Filenames are stable — the HTML `<img src>` and CSS `url()` reference them
+Filenames are stable. The HTML `<img src>` and CSS `url()` reference them
 directly. To swap in the academy's own photography for production, replace the
 file and keep the name.
 
@@ -54,4 +54,4 @@ credited here for provenance). Swap them for real staff photos before go-live:
 - 20 photos total (17 authentic Commons football images + 3 stock staff portraits).
 - Optimise/compress the JPGs before shipping so pages load fast on Gambian mobile networks.
 - Icons (ball, trophy, flag, user-check, map-pin, phone, mail, check, x, etc.) are inline
-  `<svg>` in the markup — no CDN, coloured via CSS `currentColor`.
+  `<svg>` in the markup, no CDN, coloured via CSS `currentColor`.

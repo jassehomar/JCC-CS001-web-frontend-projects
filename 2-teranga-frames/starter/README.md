@@ -1,4 +1,4 @@
-# Teranga Frames — Starter Files
+# Teranga Frames: Starter Files
 
 This is the **unstyled skeleton** for the CS001 final project. Your job is to build the full website from here.
 
@@ -13,10 +13,10 @@ This is the **unstyled skeleton** for the CS001 final project. Your job is to bu
 
 ## What you need to build
 
-1. **HTML** — fill each `<main>` with the sections listed in the TODO comments. Use semantic tags (`<section>`, `<article>`, `<figure>`/`<figcaption>`), exactly one `<h1>` per page, and a correct h2–h6 order.
-2. **CSS** — style the header/nav (Flexbox), buttons, hero, cards and galleries (CSS Grid), the contact form, and the footer. Add a `@media (max-width: 768px)` block so the nav and grids stack on mobile.
-3. **Icons** — use small **inline SVG icons** (no emoji, no icon-font CDN). Colour them with `currentColor`.
-4. **Images** — add an `images/` folder and reference real photos (or placeholders) with descriptive `alt` text.
+1. **HTML**: fill each `<main>` with the sections listed in the TODO comments. Use semantic tags (`<section>`, `<article>`, `<figure>`/`<figcaption>`), exactly one `<h1>` per page, and a correct h2–h6 order.
+2. **CSS**: style the header/nav (Flexbox), buttons, hero, cards and galleries (CSS Grid), the contact form, and the footer. Add a `@media (max-width: 768px)` block so the nav and grids stack on mobile.
+3. **Icons**: use small **inline SVG icons** (no emoji, no icon-font CDN). Colour them with `currentColor`.
+4. **Images**: add an `images/` folder and reference real photos (or placeholders) with descriptive `alt` text.
 
 ## Requirements checklist
 
@@ -29,4 +29,4 @@ This is the **unstyled skeleton** for the CS001 final project. Your job is to bu
 - [ ] `:root` CSS variables, Flexbox AND CSS Grid, hover effects with `transition`
 - [ ] Responsive `@media (max-width: 768px)` block
 
-Refer to the finished instructor sample in the parent folder if you get stuck — but try it yourself first!
+Refer to the finished instructor sample in the parent folder if you get stuck, but try it yourself first!

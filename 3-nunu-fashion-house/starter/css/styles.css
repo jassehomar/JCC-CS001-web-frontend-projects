@@ -1,0 +1,89 @@
+/* ===================================
+   Nunu Fashion House - STARTER Stylesheet
+   Only a reset, :root variables, and .container are provided.
+   Build every component style yourself. Good luck!
+   =================================== */
+
+/* ===================================
+   CSS Variables (design tokens)
+   =================================== */
+:root {
+    /* Colors */
+    --color-ink: #3B1F35;          /* Aubergine / plum — headings, primary text */
+    --color-accent: #B4326E;       /* Magenta / rose — buttons, kickers, links */
+    --color-accent-dark: #8E2456;  /* Darker rose — primary button hover */
+    --color-gold: #C9A227;         /* Gold detail — thin rules / dividers only */
+    --color-cream: #F8EFEA;        /* Blush / cream — page background */
+    --color-mauve: #8A7683;        /* Muted mauve — secondary text */
+    --color-border: #EBDCD6;       /* Card borders, dividers */
+    --color-white: #FFFFFF;        /* Cards, content surfaces */
+
+    /* Typography - bold uppercase grotesque display + clean sans body */
+    --font-display: 'Helvetica Neue', Arial, sans-serif;
+    --font-body: 'Helvetica Neue', Arial, sans-serif;
+
+    /* Spacing */
+    --spacing-xs: 0.5rem;
+    --spacing-sm: 1rem;
+    --spacing-md: 1.5rem;
+    --spacing-lg: 2.5rem;
+    --spacing-xl: 4rem;
+
+    /* Other */
+    --border-radius: 4px;
+    --transition: all 0.35s ease;
+    --max-width: 1200px;
+}
+
+/* ===================================
+   Reset & Base
+   =================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-body);
+    line-height: 1.7;
+    color: var(--color-ink);
+    background-color: var(--color-cream);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+/* ===================================
+   Container
+   =================================== */
+.container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 var(--spacing-md);
+}
+
+/* ===================================
+   TODO: Build your own styles below
+   - header / sticky nav (Flexbox); uppercase, letter-spaced logo
+   - buttons (.btn variants — solid rose, outline, light-on-dark)
+   - hero + page-header
+   - card / grid layouts (CSS Grid) for collections and pricing
+   - "how bespoke works" step list
+   - lookbook gallery with hover figcaptions
+   - contact form + boutique info panel
+   - footer (multi-column)
+   - @media (max-width: 768px) responsive block
+   =================================== */

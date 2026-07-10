@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact &amp; Bookings - Baobab Bites Cafe, Kololi</title>
+    <meta name="description" content="Book a table, order catering, or send a message to Baobab Bites Cafe on the Senegambia strip in Kololi. We reply fastest on WhatsApp.">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- ============ Header ============ -->
+    <header class="site-header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <span class="logo__mark">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><line x1="6" y1="2" x2="6" y2="4"/><line x1="10" y1="2" x2="10" y2="4"/><line x1="14" y1="2" x2="14" y2="4"/></svg>
+                    </span>
+                    <span class="logo__text">
+                        <strong>Baobab Bites</strong>
+                        <span>Cafe &middot; Kololi</span>
+                    </span>
+                </a>
+                <nav class="main-nav" aria-label="Primary">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html" class="active">Contact</a></li>
+                    </ul>
+                </nav>
+                <a href="contact.html" class="btn btn-primary header-cta">Book a table</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- ============ Page header ============ -->
+        <section class="page-header">
+            <div class="container">
+                <p class="kicker">Contact &amp; Bookings</p>
+                <h1>Come and eat with us</h1>
+                <p>Book a table, ask about catering, or just say hello. Fill in the form and we will be in touch, or reach us straight away on WhatsApp.</p>
+                <p class="breadcrumb"><a href="index.html">Home</a> / Contact</p>
+            </div>
+        </section>
+
+        <!-- ============ Contact grid ============ -->
+        <section class="section">
+            <div class="container">
+                <div class="contact-grid">
+                    <!-- Booking / enquiry form -->
+                    <form class="contact-form" action="#" method="post" novalidate>
+                        <div class="section-head" style="margin-bottom: 1.5rem;">
+                            <p class="kicker">Send a Message</p>
+                            <h2 class="section-title" style="font-size: 1.7rem;">Book a table or make an enquiry</h2>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full name</label>
+                                <input type="text" id="name" name="name" placeholder="Fatou Jallow" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone</label>
+                                <input type="tel" id="phone" name="phone" placeholder="+220 776 1420" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="you@email.com" required>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="reason">Reason for enquiry</label>
+                                <select id="reason" name="reason">
+                                    <option value="" disabled selected>Choose an option</option>
+                                    <option value="booking">Table booking</option>
+                                    <option value="catering">Catering enquiry</option>
+                                    <option value="feedback">Feedback</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="party-size">Party size</label>
+                                <input type="number" id="party-size" name="party-size" min="1" max="30" placeholder="2">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="preferred-date">Preferred date</label>
+                            <input type="date" id="preferred-date" name="preferred-date">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Your message</label>
+                            <textarea id="message" name="message" placeholder="Tell us the date and time you have in mind, any dietary needs, or what you would like to order..."></textarea>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary">Send message
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                            </button>
+                            <button type="reset" class="btn btn-reset">Clear</button>
+                        </div>
+                    </form>
+
+                    <!-- Cafe info (contact details OUTSIDE the form) -->
+                    <aside class="contact-info">
+                        <p class="kicker">Drop In</p>
+                        <h3>Baobab Bites Cafe</h3>
+
+                        <div class="info-row">
+                            <span class="icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            </span>
+                            <div>
+                                <div class="info-row__label">Address</div>
+                                <div class="info-row__value">Senegambia Strip, Kololi, The Gambia</div>
+                            </div>
+                        </div>
+
+                        <div class="info-row">
+                            <span class="icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            </span>
+                            <div>
+                                <div class="info-row__label">Phone</div>
+                                <div class="info-row__value"><a href="tel:+2207761420">+220 776 1420</a></div>
+                            </div>
+                        </div>
+
+                        <div class="info-row">
+                            <span class="icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                            </span>
+                            <div>
+                                <div class="info-row__label">WhatsApp</div>
+                                <div class="info-row__value"><a href="https://wa.me/2207761420" target="_blank" rel="noopener">+220 776 1420</a></div>
+                            </div>
+                        </div>
+
+                        <div class="info-row">
+                            <span class="icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+                            </span>
+                            <div>
+                                <div class="info-row__label">Email</div>
+                                <div class="info-row__value"><a href="mailto:hello@baobabbites.gm">hello@baobabbites.gm</a></div>
+                            </div>
+                        </div>
+
+                        <div class="info-row">
+                            <span class="icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                            </span>
+                            <div>
+                                <div class="info-row__label">Opening hours</div>
+                                <div class="info-row__value">Mon to Sat 7:30am to 8pm, Sun 8am to 4pm</div>
+                            </div>
+                        </div>
+
+                        <div class="social-row">
+                            <a href="https://wa.me/2207761420" target="_blank" rel="noopener" aria-label="WhatsApp">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                            </a>
+                            <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                            </a>
+                            <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                            </a>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ FAQ ============ -->
+        <section class="section section--cream-deep">
+            <div class="container">
+                <div class="section-head center">
+                    <p class="kicker">Good to Know</p>
+                    <h2 class="section-title">Frequently asked</h2>
+                </div>
+                <div class="faq-grid">
+                    <div class="faq-card">
+                        <h3>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg>
+                            Do you take bookings?
+                        </h3>
+                        <p>Yes. Walk-ins are always welcome, but for groups or a busy weekend we recommend booking a table. Use the form above or send a quick message on WhatsApp.</p>
+                    </div>
+                    <div class="faq-card">
+                        <h3>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 11h.01"/><path d="M11 15h.01"/><path d="M16 16h.01"/><path d="m2 16 20 6-6-20A20 20 0 0 0 2 16"/><path d="M5.71 17.11a17.04 17.04 0 0 1 11.4-11.4"/></svg>
+                            Do you do catering?
+                        </h3>
+                        <p>We cater breakfasts, lunches, and events across the Kombos, from office trays to family gatherings. Tell us the date and numbers and we will put together a menu.</p>
+                    </div>
+                    <div class="faq-card">
+                        <h3>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6"/></svg>
+                            Are you vegetarian-friendly?
+                        </h3>
+                        <p>Very. Several dishes are vegetarian, including our superkanja, fruit bowls, and bakes, and we are happy to adapt most plates. Just let us know when you order.</p>
+                    </div>
+                    <div class="faq-card">
+                        <h3>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 18H3c-.6 0-1-.4-1-1V7c0-.6.4-1 1-1h10c.6 0 1 .4 1 1v11"/><path d="M14 9h4l4 4v4c0 .6-.4 1-1 1h-2"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>
+                            Do you deliver?
+                        </h3>
+                        <p>We take WhatsApp orders for collection, and we can arrange local delivery around Kololi, Senegambia, and Kotu. Message us and we will sort it out.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ============ Footer ============ -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo__mark">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><line x1="6" y1="2" x2="6" y2="4"/><line x1="10" y1="2" x2="10" y2="4"/><line x1="14" y1="2" x2="14" y2="4"/></svg>
+                        </span>
+                        <span class="logo__text">
+                            <strong>Baobab Bites</strong>
+                            <span>Cafe &middot; Kololi</span>
+                        </span>
+                    </a>
+                    <p>Gambian home cooking, fresh juices, real coffee, and daily bakes, made from local produce on the Senegambia strip.</p>
+                    <div class="footer-social">
+                        <a href="https://wa.me/2207761420" target="_blank" rel="noopener" aria-label="WhatsApp">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                        </a>
+                        <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                        <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="tel:+2207761420">+220 776 1420</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col footer-hours">
+                    <h4>Opening Hours</h4>
+                    <div class="row"><span>Mon to Sat</span><span>7:30a to 8:00p</span></div>
+                    <div class="row"><span>Sunday</span><span>8:00a to 4:00p</span></div>
+                    <div class="row"><span>Bakes out</span><span>From 8:00a</span></div>
+                    <div class="row"><span>Find us</span><span>Senegambia, Kololi</span></div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Baobab Bites Café. All rights reserved.</p>
+                <p>Made with care on the Kololi strip, The Gambia</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

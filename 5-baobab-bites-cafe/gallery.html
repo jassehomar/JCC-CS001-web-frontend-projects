@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Baobab Bites Cafe, Kololi</title>
+    <meta name="description" content="A gallery of Baobab Bites Cafe: plated Gambian dishes, fresh juices, the morning bake, and the cosy interior on the Senegambia strip in Kololi.">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- ============ Header ============ -->
+    <header class="site-header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <span class="logo__mark">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><line x1="6" y1="2" x2="6" y2="4"/><line x1="10" y1="2" x2="10" y2="4"/><line x1="14" y1="2" x2="14" y2="4"/></svg>
+                    </span>
+                    <span class="logo__text">
+                        <strong>Baobab Bites</strong>
+                        <span>Cafe &middot; Kololi</span>
+                    </span>
+                </a>
+                <nav class="main-nav" aria-label="Primary">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="gallery.html" class="active">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+                <a href="contact.html" class="btn btn-primary header-cta">Book a table</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- ============ Page header ============ -->
+        <section class="page-header">
+            <div class="container">
+                <p class="kicker">Gallery</p>
+                <h1>A look around the cafe</h1>
+                <p>The food, the drinks, the morning bake, and the corner of Kololi we call home. Hover a photo to see what it is.</p>
+                <p class="breadcrumb"><a href="index.html">Home</a> / Gallery</p>
+            </div>
+        </section>
+
+        <!-- ============ Gallery (flexbox) ============ -->
+        <section class="section">
+            <div class="container">
+                <div class="section-head">
+                    <p class="kicker">In the Frame</p>
+                    <h2 class="section-title">Eight from the counter</h2>
+                    <p class="section-lead">Plated dishes, fresh juices, the bakery table, and the warm room where it all happens on the Senegambia strip.</p>
+                </div>
+
+                <div class="gallery">
+                    <figure>
+                        <img src="images/story-cafe.jpg" alt="The warm, cosy interior of Baobab Bites Cafe in the afternoon light">
+                        <figcaption>
+                            <span class="cat">The Cafe</span>
+                            <span class="name">Our room in the afternoon light</span>
+                        </figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/dish-yassa.jpg" alt="A bowl of chicken yassa over white rice">
+                        <figcaption>
+                            <span class="cat">Lunch</span>
+                            <span class="name">Yassa, plated up</span>
+                        </figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/drink-baobab-smoothie.jpg" alt="A close-up of a fresh baobab smoothie in a tall glass">
+                        <figcaption>
+                            <span class="cat">Drinks</span>
+                            <span class="name">Fresh baobab smoothie</span>
+                        </figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/team-aji.jpg" alt="Aji the baker at work with a tray of fresh pastries">
+                        <figcaption>
+                            <span class="cat">The Bake</span>
+                            <span class="name">Aji at the bakery table</span>
+                        </figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/drink-attaya.jpg" alt="Attaya being poured from a height into small glasses">
+                        <figcaption>
+                            <span class="cat">Attaya</span>
+                            <span class="name">The three-round pour</span>
+                        </figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/pastry-croissant.jpg" alt="A freshly baked butter croissant on the counter">
+                        <figcaption>
+                            <span class="cat">Pastry</span>
+                            <span class="name">Butter croissant, fresh from the oven</span>
+                        </figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/dish-akara.jpg" alt="A plate of freshly fried akara fritters">
+                        <figcaption>
+                            <span class="cat">Breakfast</span>
+                            <span class="name">Akara, fresh from the pan</span>
+                        </figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/owner-fatou.jpg" alt="Fatou the owner greeting guests at the door">
+                        <figcaption>
+                            <span class="cat">The Welcome</span>
+                            <span class="name">Fatou at the door</span>
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ CTA band ============ -->
+        <section class="cta-band">
+            <div class="container">
+                <p class="kicker">Come and See for Yourself</p>
+                <h2>Photos are nice. A warm plate is better.</h2>
+                <p>Everything you see is served fresh every day. Book a table or browse the menu and come taste it.</p>
+                <div class="cta-band__actions">
+                    <a href="menu.html" class="btn btn-primary">Browse the menu
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                    </a>
+                    <a href="contact.html" class="btn btn-light">Book a table</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ============ Footer ============ -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo__mark">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><line x1="6" y1="2" x2="6" y2="4"/><line x1="10" y1="2" x2="10" y2="4"/><line x1="14" y1="2" x2="14" y2="4"/></svg>
+                        </span>
+                        <span class="logo__text">
+                            <strong>Baobab Bites</strong>
+                            <span>Cafe &middot; Kololi</span>
+                        </span>
+                    </a>
+                    <p>Gambian home cooking, fresh juices, real coffee, and daily bakes, made from local produce on the Senegambia strip.</p>
+                    <div class="footer-social">
+                        <a href="https://wa.me/2207761420" target="_blank" rel="noopener" aria-label="WhatsApp">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                        </a>
+                        <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                        <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="tel:+2207761420">+220 776 1420</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col footer-hours">
+                    <h4>Opening Hours</h4>
+                    <div class="row"><span>Mon to Sat</span><span>7:30a to 8:00p</span></div>
+                    <div class="row"><span>Sunday</span><span>8:00a to 4:00p</span></div>
+                    <div class="row"><span>Bakes out</span><span>From 8:00a</span></div>
+                    <div class="row"><span>Find us</span><span>Senegambia, Kololi</span></div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Baobab Bites Café. All rights reserved.</p>
+                <p>Made with care on the Kololi strip, The Gambia</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,90 @@
+/* ===================================
+   Baobab Bites Café - STARTER Stylesheet
+   Only a reset, :root variables, and .container are provided.
+   Build every component style yourself. Good luck!
+   =================================== */
+
+/* ===================================
+   CSS Variables (design tokens)
+   =================================== */
+:root {
+    /* Colors */
+    --color-ink: #2E4630;        /* olive / forest green - headings, text, footer */
+    --color-accent: #E0993B;     /* amber / honey - buttons, price tags, active nav */
+    --color-accent-dark: #C57F26;/* amber hover */
+    --color-cream: #FBF5E9;      /* page background */
+    --color-cocoa: #5B4A38;      /* secondary / muted text */
+    --color-border: #E7DDC7;     /* card borders, dividers */
+    --color-white: #FFFFFF;      /* cards */
+
+    /* Typography - warm slab display + friendly sans body.
+       The finished sample self-hosts Bitter + Nunito Sans as woff2 (see the
+       parent css/styles.css @font-face rules). These stacks are the fallback. */
+    --font-display: 'Bitter', Georgia, 'Times New Roman', serif;
+    --font-body: 'Nunito Sans', 'Helvetica Neue', Arial, sans-serif;
+
+    /* Spacing */
+    --spacing-xs: 0.5rem;
+    --spacing-sm: 1rem;
+    --spacing-md: 1.5rem;
+    --spacing-lg: 2.5rem;
+    --spacing-xl: 4rem;
+
+    /* Other */
+    --border-radius: 12px;
+    --transition: all 0.3s ease;
+    --max-width: 1200px;
+}
+
+/* ===================================
+   Reset & Base
+   =================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-body);
+    line-height: 1.7;
+    color: var(--color-ink);
+    background-color: var(--color-cream);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+/* ===================================
+   Container
+   =================================== */
+.container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 var(--spacing-md);
+}
+
+/* ===================================
+   TODO: Build your own styles below
+   - header / sticky nav (Flexbox), .logo, .active state
+   - buttons (.btn variants) with rounded corners + transition
+   - hero + page-header
+   - card / grid layouts (CSS Grid) - featured dishes, team
+   - menu categories with item rows + amber price tags
+   - gallery with hover figcaptions
+   - contact form + info panel + FAQ cards
+   - footer (multi-column, olive-ink background)
+   - @media (max-width: 768px) responsive block
+   =================================== */

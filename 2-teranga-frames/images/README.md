@@ -1,8 +1,8 @@
 # Teranga Frames - Image Manifest
 
-All photo slots use **real royalty-free JPEG photos** downloaded from [loremflickr.com](https://loremflickr.com) (keyword-based Creative Commons photos from Flickr). They are placeholders for the studio's own work — students should swap in their real photographs, keeping the **same filename** so no HTML/CSS needs to change.
+All photo slots use **real royalty-free JPEG photos** downloaded from [loremflickr.com](https://loremflickr.com) (keyword-based Creative Commons photos from Flickr). They are placeholders for the studio's own work. Students should swap in their real photographs, keeping the **same filename** so no HTML/CSS needs to change.
 
-> UI icons (camera, phone, map-pin, instagram, etc.) are **inline SVG** written directly in the HTML — they are not files in this folder.
+> UI icons (camera, phone, map-pin, instagram, etc.) are **inline SVG** written directly in the HTML. They are not files in this folder.
 
 When replacing a photo, match the dimensions below as closely as possible (portraits taller, landscapes wider). The "keywords" column shows what each placeholder was fetched with, and doubles as a Pexels/Unsplash search suggestion.
 
@@ -10,9 +10,9 @@ When replacing a photo, match the dimensions below as closely as possible (portr
 
 | Filename | Dimensions | Subject | Keywords / Search |
 |----------|-----------|---------|-------------------|
-| `hero-portrait.jpg` | 1600 x 1000 | Home hero — bride / portrait | photography, portrait, africa |
+| `hero-portrait.jpg` | 1600 x 1000 | Home hero: bride / portrait | photography, portrait, africa |
 | `page-banner.jpg` | 1600 x 600 | Inner-page header banner | photography, studio |
-| `cta-couple.jpg` | 1600 x 800 | CTA band — couple | couple, wedding, africa |
+| `cta-couple.jpg` | 1600 x 800 | CTA band: couple | couple, wedding, africa |
 
 ## Home
 
@@ -54,12 +54,8 @@ When replacing a photo, match the dimensions below as closely as possible (portr
 | `gallery-9.jpg` | 1000 x 600 | Bakau engagement | couple, engagement, africa |
 | `gallery-10.jpg` | 600 x 600 | Fatou portrait | portrait, fashion, africa |
 
-## Contact (contact.html)
-
-| Filename | Dimensions | Subject | Keywords / Search |
-|----------|-----------|---------|-------------------|
-| `map.jpg` | 900 x 680 | Studio location / map | map, city (or embed a live Google Maps iframe) |
-
 ---
 
-**Total: 29 real JPEG photos.** UI icons are inline SVG (no files, no CDN).
+**Total: 28 real JPEG photos.** UI icons are inline SVG (no files, no CDN).
+
+> The studio location map is intentionally omitted: maps are deferred on these projects (no map on any surface).

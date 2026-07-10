@@ -4,8 +4,8 @@
     }
 </style>
 <div style="display: flex; justify-content: space-between; align-items: baseline;">
-    <strong>JASSEHCODECAMP</strong>
-    <h2 style="text-align: left; text-decoration: none; background: none; border-radius: 0; border: none; box-shadow: none; color: #4B5563; font-size: 18px; font-weight: 500; padding-left: 0; margin-top: 10px; text-transform: uppercase">JCC CS001 — Fundamentals of Computer Science</h2>
+    <img src="../../../../../public/images/logo.png" height="25px">
+    <h2 style="text-align: left; text-decoration: none; background: none; border-radius: 0; border: none; box-shadow: none; color: #4B5563; font-size: 18px; font-weight: 500; padding-left: 0; margin-top: 10px; text-transform: uppercase">JCC CS001: Fundamentals of Computer Science</h2>
 </div>
 
 <h2 style="text-align: center; margin-bottom: 30px;">Instructor Reference: Teranga Frames (HTML + CSS)</h2>
@@ -16,11 +16,11 @@ This is a fully-styled sample website demonstrating HTML and CSS best practices 
 
 ## Project Overview
 
-**Business:** Teranga Frames — Editorial Photography Studio, Fajara/Serekunda, The Gambia
+**Business:** Teranga Frames, Editorial Photography Studio, Fajara/Serekunda, The Gambia
 **Concept:** *Teranga* is Wolof for the warm hospitality The Gambia is known for.
-**Pages:** 4 (Home, Services, Gallery, Contact) — the studio "About" story and team are folded into the Home page
+**Pages:** 4 (Home, Services, Gallery, Contact); the studio "About" story and team are folded into the Home page
 **Styling:** Full CSS with CSS variables, Flexbox, Grid, responsive design, hover effects
-**Mood:** Elegant, editorial, high-end — serif display headings paired with a clean sans body
+**Mood:** Elegant, editorial, high-end: serif display headings paired with a clean sans body
 **Media:** Real royalty-free JPEG photos for photo slots; inline SVG (no CDN) for all UI icons
 
 ---
@@ -29,10 +29,10 @@ This is a fully-styled sample website demonstrating HTML and CSS best practices 
 
 ```
 2-teranga-frames/
-├── index.html          (Home — includes folded About + team)
-├── portfolio.html      (Services — packages + Dalasi pricing)
-├── gallery.html        (Gallery — 10-image masonry grid)
-├── contact.html        (Contact — booking enquiry form)
+├── index.html          (Home: includes folded About + team)
+├── portfolio.html      (Services: packages + Dalasi pricing)
+├── gallery.html        (Gallery: 10-image masonry grid)
+├── contact.html        (Contact: booking enquiry form)
 ├── css/
 │   └── styles.css
 ├── images/             (29 real JPEG photos + README manifest)
@@ -51,7 +51,7 @@ This is a fully-styled sample website demonstrating HTML and CSS best practices 
 └── starter/            (unstyled skeleton for students)
 ```
 
-*UI icons (camera, phone, map-pin, instagram, etc.) are inline SVG inside the HTML — not image files.*
+*UI icons (camera, phone, map-pin, instagram, etc.) are inline SVG inside the HTML, not image files.*
 
 ---
 
@@ -61,7 +61,7 @@ This is a fully-styled sample website demonstrating HTML and CSS best practices 
 |-------|----------|-------|
 | Ink | `#1F1B18` | Headings, primary text |
 | Black | `#141414` | Footer background |
-| Terracotta | `#C8703A` | Accent — buttons, kickers, rules, hover borders |
+| Terracotta | `#C8703A` | Accent: buttons, kickers, rules, hover borders |
 | Terracotta Dark | `#A85826` | Primary button hover |
 | Cream | `#FAF8F5` | Page background, light text on dark |
 | Taupe | `#8A8178` | Secondary / muted text |
@@ -157,7 +157,7 @@ nav ul {
 - `date` input for preferred date
 - `<textarea>` for the message
 - **Every** input paired with a `<label>` via `for`/`id`
-- Submit and reset buttons — **every `<button>` has a `type` attribute**
+- Submit and reset buttons; **every `<button>` has a `type` attribute**
 
 ### Links
 - Internal navigation across all 4 pages on every page
@@ -183,10 +183,10 @@ nav ul {
 
 ### index.html (Home)
 - Large hero with dark overlay, left-aligned kicker + serif H1 + dual CTA
-- Intro split (text + studio image) — the folded "About the Studio" story
+- Intro split (text + studio image): the folded "About the Studio" story
 - Six service cards (inline SVG icons)
 - Featured work grid (masonry-style with `wide`/`tall` spans + hover figcaptions)
-- "Meet the studio" team section — three photographers with circular portraits (Awa, Modou, Fatou)
+- "Meet the studio" team section: three photographers with circular portraits (Awa, Modou, Fatou)
 - Stats strip
 - Two testimonials
 - CTA band over imagery
@@ -234,7 +234,7 @@ nav ul {
 | `.cta-band` | Full-width call-to-action over imagery |
 | `.contact-grid` / `.contact-form` / `.contact-info` | Contact layout |
 | `.form-group` / `.form-row` | Form field wrappers |
-| `.faq-card` | FAQ item — neutral hairline card with hover lift |
+| `.faq-card` | FAQ item: neutral hairline card with hover lift |
 | `.btn` / `.btn-primary` / `.btn-outline` / `.btn-light` / `.btn-reset` | Button variants |
 
 ---
@@ -247,7 +247,7 @@ nav ul {
 - **WhatsApp** contact link (popular in The Gambia)
 - **Realistic Gambian names:** Awa Ceesay, Modou Jallow, Fatou Sanneh, Ndey Jobe, Ebrima Touray, the Njie family
 - **Cultural touches:** attaya (tea) ritual set, naming ceremonies, henna night, Independence gala
-- *Teranga* framing — warm Gambian hospitality as the brand promise
+- *Teranga* framing: warm Gambian hospitality as the brand promise
 
 ---
 
@@ -256,11 +256,11 @@ nav ul {
 This is an **instructor reference** demonstrating expected techniques. For your project:
 
 1. You are **not** expected to match this exact complexity.
-2. Get the **HTML structure** right first — semantic tags, one `<h1>` per page, proper heading order.
+2. Get the **HTML structure** right first: semantic tags, one `<h1>` per page, proper heading order.
 3. Wire **every form label** to its input with `for`/`id`, and give **every `<button>` a `type`**.
-4. Add CSS progressively — start with the `:root` variables and `.container`, then layout, then polish.
+4. Add CSS progressively: start with the `:root` variables and `.container`, then layout, then polish.
 5. The **serif-heading / sans-body pairing** is what makes this feel editorial. Try it before reaching for downloaded fonts.
-6. This reference uses **real placeholder photos** (from loremflickr) and **inline SVG icons** — no emoji and no icon-font CDN. Swap in your own photos at the end, keeping the filenames.
+6. This reference uses **real placeholder photos** (from loremflickr) and **inline SVG icons**: no emoji and no icon-font CDN. Swap in your own photos at the end, keeping the filenames.
 7. The package prices are realistic for the Gambian market.
 
 ---
@@ -280,4 +280,4 @@ For students sourcing real images from Unsplash/Pexels (see `images/README.md` f
 
 ---
 
-*JCC — Where Users Become Builders*
+*JCC: Where Users Become Builders*

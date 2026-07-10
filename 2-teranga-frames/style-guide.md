@@ -1,4 +1,4 @@
-# Teranga Frames (CS001) — Style Guide
+# Teranga Frames (CS001): Style Guide
 
 An elegant, editorial visual system for a Gambian photography studio. The identity pairs a **serif display face** for headings with a **clean sans-serif body**, generous whitespace, thin terracotta rule accents, and uppercase letter-spaced kickers.
 

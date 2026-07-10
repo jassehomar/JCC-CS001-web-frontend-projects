@@ -1,0 +1,88 @@
+/* ===================================
+   Kairaba Properties - STARTER Stylesheet
+   Only a reset, :root variables, and .container are provided.
+   Build every component style yourself. Good luck!
+   =================================== */
+
+/* ===================================
+   CSS Variables (design tokens)
+   =================================== */
+:root {
+    /* Colors */
+    --color-navy: #12263A;
+    --color-brass: #C2A050;
+    --color-brass-dark: #A5863B;
+    --color-sand: #F4EFE7;
+    --color-slate: #5B6B7B;
+    --color-border: #E2DACE;
+    --color-white: #FFFFFF;
+
+    /* Typography - clean sans throughout (weight + size do the work) */
+    --font-display: 'Helvetica Neue', Arial, sans-serif;
+    --font-body: 'Helvetica Neue', Arial, sans-serif;
+
+    /* Spacing */
+    --spacing-xs: 0.5rem;
+    --spacing-sm: 1rem;
+    --spacing-md: 1.5rem;
+    --spacing-lg: 2.5rem;
+    --spacing-xl: 4rem;
+
+    /* Other */
+    --border-radius: 8px;
+    --transition: all 0.3s ease;
+    --max-width: 1200px;
+}
+
+/* ===================================
+   Reset & Base
+   =================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-body);
+    line-height: 1.7;
+    color: var(--color-navy);
+    background-color: var(--color-sand);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+/* ===================================
+   Container
+   =================================== */
+.container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 var(--spacing-md);
+}
+
+/* ===================================
+   TODO: Build your own styles below
+   - header / sticky nav (Flexbox)
+   - buttons (.btn variants)
+   - hero + page-header
+   - service cards / grid layouts (CSS Grid)
+   - property listing cards (price, For Sale/For Rent tag, beds/baths/size specs)
+   - gallery with hover zoom + figcaptions
+   - contact form + office info panel + FAQ
+   - footer (multi-column)
+   - @media (max-width: 768px) responsive block
+   =================================== */

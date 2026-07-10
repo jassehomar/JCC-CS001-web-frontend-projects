@@ -1,25 +1,25 @@
 <div style="display: flex; justify-content: space-between; align-items: baseline;">
-    <span style="font-weight: 700; letter-spacing: 0.02em;">JASSEHCODECAMP</span>
-    <span style="color:#4B5563; font-size:18px; font-weight:500; text-transform:uppercase;">JCC CS001 — Fundamentals of Computer Science</span>
+    <img src="../../../../../public/images/logo.png" height="25px">
+    <span style="color:#4B5563; font-size:18px; font-weight:500; text-transform:uppercase;">JCC CS001: Fundamentals of Computer Science</span>
 </div>
 
 <h2 style="text-align:center; margin-bottom:30px;">Instructor Reference: Smiling Coast FC Academy (HTML + CSS)</h2>
 
 A fully-built, instructor-reference website for the CS001 Web Frontend final
-project. Design system: **"Editorial Academy — chalk & ink"** — a restrained,
+project. Design system: **"Editorial Academy, chalk & ink"**, a restrained,
 photography-led, magazine-style identity for a Gambian youth football academy.
 
 ---
 
 ## Project Overview
 
-**Business:** Smiling Coast FC Academy — youth football academy, Kololi / Bakau, The Gambia
+**Business:** Smiling Coast FC Academy, youth football academy, Kololi / Bakau, The Gambia
 **Pages:** 4 (Home, Programs, Gallery, Contact)
 **Styling:** Hand-written CSS with self-hosted fonts, Flexbox layouts, and a responsive `@media` breakpoint. No JavaScript.
 
 > This reference goes beyond what students must produce (self-hosted fonts, an
 > editorial type system). Students are marked on their **best 3 pages** and are
-> **not** expected to match this complexity — focus on correct HTML, a clean
+> **not** expected to match this complexity. Focus on correct HTML, a clean
 > Flexbox layout, and a consistent look.
 
 ---
@@ -56,7 +56,7 @@ photography-led, magazine-style identity for a Gambian youth football academy.
 ## CSS Features Demonstrated
 
 - **CSS variables** (`:root` tokens for colour, type, spacing)
-- **Self-hosted fonts** via `@font-face` (`../fonts/*.woff2`, `font-display: swap`) — no CDN
+- **Self-hosted fonts** via `@font-face` (`../fonts/*.woff2`, `font-display: swap`), no CDN
 - **Flexbox** for navigation, card rows, the gallery, and the footer
 - **Responsive** `@media (max-width: 768px)` that stacks the nav and card rows
 - **Hover & transitions** on links, buttons, and gallery images
@@ -69,7 +69,7 @@ photography-led, magazine-style identity for a Gambian youth football academy.
 - Semantic structure: `<header>`, `<nav>`, `<main>`, `<section>`, `<footer>`
 - `<figure>` / `<figcaption>` in the gallery
 - An accessible contact form: labels wired with `for` / `id`, typed buttons
-- Inline **SVG icons** (Lucide-style, painted via `currentColor`) — no emoji
+- Inline **SVG icons** (Lucide-style, painted via `currentColor`), no emoji
 - External links with `target="_blank"`
 
 ---
@@ -120,7 +120,7 @@ Two-column enquiry form + studio details (address, phone, WhatsApp, hours, map l
 
 1. You are **not** expected to self-host fonts or match this type system.
 2. Build **at least 3 pages** (Home required); you are marked on your best 3.
-3. Use **Flexbox** for your layouts — `display: flex`, `flex-wrap`, `gap`.
+3. Use **Flexbox** for your layouts: `display: flex`, `flex-wrap`, `gap`.
 4. Keep one `<h1>` per page and wire every form label to its input.
 5. Get free images from [Unsplash](https://unsplash.com) / [Pexels](https://pexels.com); credit sources.
 
@@ -131,4 +131,4 @@ Two-column enquiry form + studio details (address, phone, WhatsApp, hours, map l
 
 ---
 
-*JCC — Where Users Become Builders*
+*JCC: Where Users Become Builders*

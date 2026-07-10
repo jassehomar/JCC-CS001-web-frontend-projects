@@ -401,6 +401,9 @@ section {
     border-radius: var(--border-radius);
     box-shadow: var(--shadow);
     width: 100%;
+    max-width: 500px;
+    object-fit: cover;
+    object-position: center;
 }
 
 /* ===================================
@@ -452,13 +455,13 @@ section {
    Portfolio / Work Grid (masonry-ish)
    =================================== */
 .work-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    grid-auto-rows: 260px;
+    display: flex;
+    flex-wrap: wrap;
     gap: var(--spacing-sm);
 }
 
 .work-item {
+    flex: 1 1 320px;
     position: relative;
     overflow: hidden;
     border-radius: var(--border-radius);
@@ -466,21 +469,13 @@ section {
 
 .work-item img {
     width: 100%;
-    height: 100%;
+    height: clamp(260px, 26vw, 340px);
     object-fit: cover;
     transition: var(--transition);
 }
 
 .work-item:hover img {
     transform: scale(1.06);
-}
-
-.work-item.tall {
-    grid-row: span 2;
-}
-
-.work-item.wide {
-    grid-column: span 2;
 }
 
 .work-item figcaption {
@@ -656,13 +651,13 @@ section {
    Gallery - Masonry Grid with Figcaptions
    =================================== */
 .gallery-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    grid-auto-rows: 220px;
+    display: flex;
+    flex-wrap: wrap;
     gap: var(--spacing-sm);
 }
 
 .gallery-item {
+    flex: 1 1 260px;
     position: relative;
     overflow: hidden;
     border-radius: var(--border-radius);
@@ -670,7 +665,7 @@ section {
 
 .gallery-item img {
     width: 100%;
-    height: 100%;
+    height: clamp(200px, 20vw, 260px);
     object-fit: cover;
     transition: var(--transition);
 }
@@ -678,9 +673,6 @@ section {
 .gallery-item:hover img {
     transform: scale(1.06);
 }
-
-.gallery-item.tall { grid-row: span 2; }
-.gallery-item.wide { grid-column: span 2; }
 
 .gallery-item figcaption {
     position: absolute;
@@ -1009,20 +1001,6 @@ section {
     font-size: 0.9rem;
 }
 
-/* Map placeholder */
-.map-embed {
-    margin-top: var(--spacing-lg);
-    border-radius: var(--border-radius);
-    overflow: hidden;
-    border: 1px solid var(--color-border);
-}
-
-.map-embed img {
-    width: 100%;
-    height: 340px;
-    object-fit: cover;
-}
-
 /* FAQ */
 .faq-grid {
     display: grid;
@@ -1147,9 +1125,7 @@ footer {
 
     .split,
     .cards-grid,
-    .work-grid,
     .pricing-grid,
-    .gallery-grid,
     .team-grid,
     .stats-strip,
     .quote-grid,
@@ -1161,17 +1137,9 @@ footer {
         grid-template-columns: 1fr;
     }
 
-    .work-item.tall,
-    .work-item.wide,
-    .gallery-item.tall,
-    .gallery-item.wide {
-        grid-row: span 1;
-        grid-column: span 1;
-    }
-
-    .work-grid,
-    .gallery-grid {
-        grid-auto-rows: 240px;
+    .work-item,
+    .gallery-item {
+        flex-basis: 100%;
     }
 
     .form-buttons {

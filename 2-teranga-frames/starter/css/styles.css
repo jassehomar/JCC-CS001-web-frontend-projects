@@ -1,0 +1,88 @@
+/* ===================================
+   Teranga Frames - STARTER Stylesheet
+   Only a reset, :root variables, and .container are provided.
+   Build every component style yourself. Good luck!
+   =================================== */
+
+/* ===================================
+   CSS Variables (design tokens)
+   =================================== */
+:root {
+    /* Colors */
+    --color-black: #141414;
+    --color-ink: #1F1B18;
+    --color-cream: #FAF8F5;
+    --color-accent: #C8703A;
+    --color-accent-dark: #A85826;
+    --color-taupe: #8A8178;
+    --color-border: #E7E1D8;
+    --color-white: #FFFFFF;
+
+    /* Typography - serif display + sans body */
+    --font-display: 'Georgia', 'Times New Roman', serif;
+    --font-body: 'Helvetica Neue', Arial, sans-serif;
+
+    /* Spacing */
+    --spacing-xs: 0.5rem;
+    --spacing-sm: 1rem;
+    --spacing-md: 1.5rem;
+    --spacing-lg: 2.5rem;
+    --spacing-xl: 4rem;
+
+    /* Other */
+    --border-radius: 2px;
+    --transition: all 0.35s ease;
+    --max-width: 1200px;
+}
+
+/* ===================================
+   Reset & Base
+   =================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-body);
+    line-height: 1.7;
+    color: var(--color-ink);
+    background-color: var(--color-cream);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+/* ===================================
+   Container
+   =================================== */
+.container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 var(--spacing-md);
+}
+
+/* ===================================
+   TODO: Build your own styles below
+   - header / sticky nav (Flexbox)
+   - buttons (.btn variants)
+   - hero + page-header
+   - card / grid layouts (CSS Grid)
+   - gallery with hover figcaptions
+   - contact form + info panel
+   - footer (multi-column)
+   - @media (max-width: 768px) responsive block
+   =================================== */
